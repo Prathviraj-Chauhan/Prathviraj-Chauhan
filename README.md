@@ -16,10 +16,11 @@ pursuing B.tech C.S.E (Full Stack Development)</p>
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 43 contributions on 12 active days. Longest streak 3 days, 0 stars, 0 followers, 3 years on GitHub. Languages: JavaScript 25%, CSS 24%, Java 20%, HTML 13%, Python 8%." src="./assets/adhd-signal-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
 </picture>
 </p>
+
 
 <details>
 <summary><sub>Reading the signal</sub></summary>
