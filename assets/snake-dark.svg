@@ -488,5 +488,5 @@
 <text x="948" y="138" font-size="17" fill="#8b949e">Dec</text>
 <rect x="64" y="466" width="1152" height="8" rx="4" fill="#21262d"/><rect x="64" y="466" width="0" height="8" rx="4" fill="#39d353"><animate attributeName="width" dur="32.53s" repeatCount="indefinite" keyTimes="0;0.85121;1" values="0;1152;1152" /></rect>
 <text x="64" y="510" font-size="20" fill="#8b949e">Active days <tspan font-weight="700" fill="#e6edf3">172 of 182</tspan></text>
-<text x="1216" y="510" text-anchor="end" font-size="20" fill="#8b949e">Biggest day <tspan font-weight="700" fill="#e6edf3">68 on 24 December</tspan></text>
+<text x="1216" y="510" text-anchor="end" font-size="20" fill="#8b949e">Biggest day <tspan font-weight="700" fill="#e6edf3">11 on 03 May</tspan></text>
 </g><rect x=".75" y=".75" width="1278.5" height="538.5" rx="18" fill="none" stroke="#30363d" stroke-width="1.5"/></svg>
